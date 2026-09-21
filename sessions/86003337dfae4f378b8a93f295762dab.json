@@ -1,0 +1,30 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click inside the box that says \"search\".  \n2. Type the words you want to search for.  \n3. Click the button that says \"Search\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click inside the box that says \"search\".",
+            "selected_element": {
+                "id": "id-12",
+                "tag": "input",
+                "text": "search (type=search)",
+                "type": "search"
+            },
+            "timestamp": "2026-09-20T22:56:26.451852"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type the words you want to search for.",
+            "selected_element": {
+                "id": "id-12",
+                "tag": "input",
+                "text": "search (type=search)",
+                "type": "search"
+            },
+            "timestamp": "2026-09-20T22:56:31.384615"
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Compose\".  \n2. Click inside the box that says \"To\".  \n3. Type the email address of the person you want to message.  \n4. Click inside the box that says \"Subject\".  \n5. Type a short subject for your message.  \n6. Click inside the large text area below the subject line.  \n7. Type the body of your message.  \n8. Click the button that says \"Send\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Compose\".",
+            "selected_element": {
+                "id": "id-29",
+                "tag": "div",
+                "text": "Compose",
+                "role": "button"
+            },
+            "timestamp": "2026-09-18T16:13:45.089001"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Click inside the box that says \"To\".",
+            "selected_element": null,
+            "timestamp": "2026-09-18T16:13:50.123601"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Type the email address of the person you want to message.",
+            "selected_element": null,
+            "timestamp": "2026-09-18T16:13:53.286809"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Click inside the box that says \"Subject\".",
+            "selected_element": null,
+            "timestamp": "2026-09-18T16:13:56.509153"
+        },
+        {
+            "step_number": 5,
+            "step_text": "5. Type a short subject for your message.",
+            "selected_element": null,
+            "timestamp": "2026-09-18T16:13:59.739550"
+        }
+    ]
+}

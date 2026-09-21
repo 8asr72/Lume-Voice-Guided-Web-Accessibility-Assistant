@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"3 12 3 12 Now playing\".  \n2. Wait for the video page to load.  \n3. Click the button that says \"Play\" (usually a triangle icon in the video player)."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"3 12 3 12 Now playing\".",
+            "selected_element": {
+                "id": "id-34",
+                "tag": "a",
+                "text": "3 12 3 12 Now playing"
+            },
+            "timestamp": "2026-09-21T02:53:23.657456"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Close highlight\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Close highlight\".",
+            "selected_element": {
+                "id": "id-40",
+                "tag": "button",
+                "text": "Close highlight (type=button)",
+                "type": "button"
+            },
+            "timestamp": "2026-09-20T22:14:12.560763"
+        }
+    ]
+}

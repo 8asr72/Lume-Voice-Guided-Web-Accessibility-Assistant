@@ -1,0 +1,125 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the drop\u2011down list that says \"Select 2024 25 2023 24 2022 23 2021 22 2020 21 2019 20 2018\".  \n2. Choose the appropriate year for your application.  \n3. Click the box that says \"ssc exam no\".  \n4. Type your SSC exam number.  \n5. Click the box that says \"ssc pass year\".  \n6. Type the year you passed SSC.  \n7. Click the drop\u2011down list that says \"Select SSC Regular SSC Supplementary CBSE ICSE Other Board O\".  \n8. Choose the board you studied under.  \n9. Click the box that says \"appl dob\".  \n10. Type your date of birth in the required format.  \n11. Click the button that says \"submit\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the drop\u2011down list that says \"Select 2024 25 2023 24 2022 23 2021 22 2020 21 2019 20 2018\".",
+            "selected_element": {
+                "id": "id-14",
+                "tag": "select",
+                "text": "Select 2024 25 2023 24 2022 23 2021 22 2020 21 2019 20 2018"
+            },
+            "timestamp": "2026-09-20T18:41:45.726387"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Choose the appropriate year for your application.",
+            "selected_element": {
+                "id": "id-14",
+                "tag": "select",
+                "text": "Select 2024 25 2023 24 2022 23 2021 22 2020 21 2019 20 2018"
+            },
+            "timestamp": "2026-09-20T18:41:53.129376"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Click the box that says \"ssc exam no\".",
+            "selected_element": {
+                "id": "id-15",
+                "tag": "input",
+                "text": "ssc exam no (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:41:57.227661"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Type your SSC exam number.",
+            "selected_element": {
+                "id": "id-15",
+                "tag": "input",
+                "text": "ssc exam no (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:42:01.166563"
+        },
+        {
+            "step_number": 5,
+            "step_text": "5. Click the box that says \"ssc pass year\".",
+            "selected_element": {
+                "id": "id-16",
+                "tag": "input",
+                "text": "ssc pass year (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:42:07.978804"
+        },
+        {
+            "step_number": 6,
+            "step_text": "6. Type the year you passed SSC.",
+            "selected_element": {
+                "id": "id-16",
+                "tag": "input",
+                "text": "ssc pass year (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:42:12.788091"
+        },
+        {
+            "step_number": 7,
+            "step_text": "7. Click the drop\u2011down list that says \"Select SSC Regular SSC Supplementary CBSE ICSE Other Board O\".",
+            "selected_element": {
+                "id": "id-17",
+                "tag": "select",
+                "text": "Select SSC Regular SSC Supplementary CBSE ICSE Other Board O"
+            },
+            "timestamp": "2026-09-20T18:42:18.160094"
+        },
+        {
+            "step_number": 8,
+            "step_text": "8. Choose the board you studied under.",
+            "selected_element": {
+                "id": "id-17",
+                "tag": "select",
+                "text": "Select SSC Regular SSC Supplementary CBSE ICSE Other Board O"
+            },
+            "timestamp": "2026-09-20T18:42:22.155387"
+        },
+        {
+            "step_number": 9,
+            "step_text": "9. Click the box that says \"appl dob\".",
+            "selected_element": {
+                "id": "id-18",
+                "tag": "input",
+                "text": "appl dob (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:42:29.792120"
+        },
+        {
+            "step_number": 10,
+            "step_text": "10. Type your date of birth in the required format.",
+            "selected_element": {
+                "id": "id-18",
+                "tag": "input",
+                "text": "appl dob (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:42:35.421668"
+        },
+        {
+            "step_number": 11,
+            "step_text": "11. Click the button that says \"submit\".",
+            "selected_element": {
+                "id": "id-19",
+                "tag": "input",
+                "text": "submit (type=submit)",
+                "type": "submit"
+            },
+            "timestamp": "2026-09-20T18:42:44.539637"
+        }
+    ]
+}

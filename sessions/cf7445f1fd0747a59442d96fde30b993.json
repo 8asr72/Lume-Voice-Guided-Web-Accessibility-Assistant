@@ -1,0 +1,29 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Create\".  \n2. In the menu that appears, click the option that says \"Go live\".  \n3. Click the button that says \"Next\" to go to the live\u2011stream setup page.  \n4. Click the box that says \"Title\" and type a title for your live video.  \n5. Click the box that says \"Description\" and type a description if you want.  \n6. Click the button that says \"Live\" (or \"Start streaming\") to begin your YouTube live broadcast."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Create\".",
+            "selected_element": {
+                "id": "id-11",
+                "tag": "button",
+                "text": "Create"
+            },
+            "timestamp": "2026-09-21T02:53:46.236327"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the menu that appears, click the option that says \"Go live\".",
+            "selected_element": {
+                "id": "id-31",
+                "tag": "button",
+                "text": "Live",
+                "role": "tab"
+            },
+            "timestamp": "2026-09-21T02:53:50.480558"
+        }
+    ]
+}

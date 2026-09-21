@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Know Your Application No\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Know Your Application No\".",
+            "selected_element": {
+                "id": "id-36",
+                "tag": "a",
+                "text": "Know Your Application No"
+            },
+            "timestamp": "2026-09-20T18:31:36.353843"
+        }
+    ]
+}

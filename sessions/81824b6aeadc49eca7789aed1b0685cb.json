@@ -1,0 +1,36 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Search\".  \n2. Type the words \"Kenju held it for me\" into the search box that appears.  \n3. Press the Enter key on your keyboard.  \n4. Look through the list of results that appear and click the link that best matches the phrase you entered."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Search\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:35:57.653071"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type the words \"Kenju held it for me\" into the search box that appears.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:36:00.982870"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Press the Enter key on your keyboard.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:36:09.730274"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Look through the list of results that appear and click the link that best matches the phrase you entered.",
+            "selected_element": {
+                "id": "id-8",
+                "tag": "a",
+                "text": "FIXTURES RESULTS (Fixtures & Results)"
+            },
+            "timestamp": "2026-09-20T18:36:18.790561"
+        }
+    ]
+}

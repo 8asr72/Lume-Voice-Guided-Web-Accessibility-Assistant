@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"SCROLL\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"SCROLL\".",
+            "selected_element": {
+                "id": "id-23",
+                "tag": "a",
+                "text": "SCROLL"
+            },
+            "timestamp": "2026-09-20T22:13:48.963421"
+        }
+    ]
+}

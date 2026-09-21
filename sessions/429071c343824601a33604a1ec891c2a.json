@@ -1,0 +1,41 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click inside the box that says \"username or email\".  \n2. Type the username or email address.  \n3. Click inside the box that says \"password\".  \n4. Type the password.  \n5. Click the button that says \"Continue\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click inside the box that says \"username or email\".",
+            "selected_element": {
+                "id": "id-4",
+                "tag": "input",
+                "text": "username or email (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:39:24.445497"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type the username or email address.",
+            "selected_element": {
+                "id": "id-4",
+                "tag": "input",
+                "text": "username or email (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:39:32.001158"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Click inside the box that says \"password\".",
+            "selected_element": {
+                "id": "id-5",
+                "tag": "input",
+                "text": "password (type=password)",
+                "type": "password"
+            },
+            "timestamp": "2026-09-20T18:39:40.421840"
+        }
+    ]
+}

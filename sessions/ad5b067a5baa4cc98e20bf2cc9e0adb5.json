@@ -1,0 +1,6 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Look at the address bar at the top of the browser window.  \n2. Check that the web address begins with \"https://\".  \n3. Verify that a small padlock icon appears to the left of the address.  \n4. Click the padlock icon.  \n5. Read the information that appears about the site's security certificate.  \n6. If the address starts with \"https://\" and the padlock shows the certificate is valid, the site is generally safe to use."
+    ]
+}

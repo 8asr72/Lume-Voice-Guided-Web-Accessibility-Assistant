@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Virtual Tour\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Virtual Tour\".",
+            "selected_element": {
+                "id": "id-43",
+                "tag": "a",
+                "text": "Virtual Tour"
+            },
+            "timestamp": "2026-09-20T18:16:42.400471"
+        }
+    ]
+}

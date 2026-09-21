@@ -1,0 +1,29 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Admissions\".  \n2. In the search box that says \"Find a course study area or department (Find a course, study\", click inside it.  \n3. Type the word \"Chupinchu\".  \n4. Click the button that says \"Search\".  \n5. Look through the results that appear and click the link that contains the word \"Chupinchu\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Admissions\".",
+            "selected_element": {
+                "id": "id-5",
+                "tag": "a",
+                "text": "Admissions"
+            },
+            "timestamp": "2026-09-21T09:51:48.380670"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the search box that says \"Find a course study area or department (Find a course, study\", click inside it.",
+            "selected_element": {
+                "id": "id-34",
+                "tag": "input",
+                "text": "Find a course study area or department (Find a course, study",
+                "type": "search"
+            },
+            "timestamp": "2026-09-21T09:52:13.060341"
+        }
+    ]
+}

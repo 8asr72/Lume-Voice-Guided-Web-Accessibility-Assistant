@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Learner's Licence\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Learner's Licence\".",
+            "selected_element": {
+                "id": "id-23",
+                "tag": "a",
+                "text": "Learner s Licence"
+            },
+            "timestamp": "2026-09-21T02:54:36.844833"
+        }
+    ]
+}

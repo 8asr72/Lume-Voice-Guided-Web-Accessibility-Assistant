@@ -1,0 +1,42 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Compose\".  \n2. In the new message window, click the button that says \"More email options\".  \n3. In the formatting toolbar that appears, click the button that looks like a highlighter (usually a small rectangle with a color).  \n4. Choose the highlight color you want."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Compose\".",
+            "selected_element": {
+                "id": "id-30",
+                "tag": "div",
+                "text": "Compose",
+                "role": "button"
+            },
+            "timestamp": "2026-09-20T18:04:37.142110"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the new message window, click the button that says \"More email options\".",
+            "selected_element": {
+                "id": "id-49",
+                "tag": "div",
+                "text": "[div] (More email options)",
+                "role": "button"
+            },
+            "timestamp": "2026-09-20T18:04:42.929297"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. In the formatting toolbar that appears, click the button that looks like a highlighter (usually a small rectangle with a color).",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:04:49.718368"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Choose the highlight color you want.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:04:53.036768"
+        }
+    ]
+}

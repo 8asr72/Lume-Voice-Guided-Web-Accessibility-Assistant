@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"RANKINGS\".  \n2. On the Rankings page, click the tab or link that says \"MEN'S BATSMEN\".  \n3. View the list that appears; it is the men's batting ranking."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"RANKINGS\".",
+            "selected_element": {
+                "id": "id-7",
+                "tag": "a",
+                "text": "RANKINGS (rankings)"
+            },
+            "timestamp": "2026-09-20T18:35:39.763245"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"RANKINGS\".  \n2. On the Rankings page, click the tab or link that says \"Bowling\".  \n3. Click the option that says \"Men\".  \n4. Read the list that shows the men's bowling ranking."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"RANKINGS\".",
+            "selected_element": {
+                "id": "id-7",
+                "tag": "a",
+                "text": "RANKINGS (rankings)"
+            },
+            "timestamp": "2026-09-20T18:35:13.430391"
+        }
+    ]
+}

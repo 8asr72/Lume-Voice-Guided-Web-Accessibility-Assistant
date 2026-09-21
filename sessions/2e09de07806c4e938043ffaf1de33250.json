@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Admissions\".  \n2. Scroll down the page until you see the link that says \"Admissions TG ECET WP 2026 Lateral Entry to B Tech for Worki\".  \n3. Click the link that says \"Admissions TG ECET WP 2026 Lateral Entry to B Tech for Worki\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Admissions\".",
+            "selected_element": {
+                "id": "id-5",
+                "tag": "a",
+                "text": "Admissions"
+            },
+            "timestamp": "2026-09-21T09:51:24.890719"
+        }
+    ]
+}

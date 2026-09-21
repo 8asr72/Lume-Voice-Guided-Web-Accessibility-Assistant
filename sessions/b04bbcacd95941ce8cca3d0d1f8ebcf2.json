@@ -1,0 +1,40 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click inside the box that says \"Search\".\n2. Type the words you want to look for.\n3. Click the button that says \"Search\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click inside the box that says \"Search\".",
+            "selected_element": {
+                "id": "id-6",
+                "tag": "input",
+                "text": "Search (type=text)",
+                "type": "text",
+                "role": "combobox"
+            },
+            "timestamp": "2026-09-21T01:55:34.189205"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type the words you want to look for.",
+            "selected_element": {
+                "id": "id-7",
+                "tag": "button",
+                "text": "Search"
+            },
+            "timestamp": "2026-09-21T01:55:41.832442"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Click the button that says \"Search\".",
+            "selected_element": {
+                "id": "id-7",
+                "tag": "button",
+                "text": "Search"
+            },
+            "timestamp": "2026-09-21T01:55:51.517449"
+        }
+    ]
+}

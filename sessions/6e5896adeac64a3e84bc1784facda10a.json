@@ -1,0 +1,53 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Compose\".  \n2. Click inside the box that says \"To\".  \n3. Type the recipient\u2019s email address.  \n4. Click inside the box that says \"Subject\".  \n5. Type a subject for your email.  \n6. Click inside the main message area below the subject.  \n7. Type the body of your email.  \n8. Click the button that says \"Send\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Compose\".",
+            "selected_element": {
+                "id": "id-30",
+                "tag": "div",
+                "text": "Compose",
+                "role": "button"
+            },
+            "timestamp": "2026-09-20T18:03:26.372483"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Click inside the box that says \"To\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:03:32.135743"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Type the recipient\u2019s email address.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:03:35.298175"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Click inside the box that says \"Subject\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:03:38.493892"
+        },
+        {
+            "step_number": 5,
+            "step_text": "5. Type a subject for your email.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:03:41.499755"
+        },
+        {
+            "step_number": 6,
+            "step_text": "6. Click inside the main message area below the subject.",
+            "selected_element": {
+                "id": "id-19",
+                "tag": "input",
+                "text": "text box"
+            },
+            "timestamp": "2026-09-20T18:03:44.774770"
+        }
+    ]
+}

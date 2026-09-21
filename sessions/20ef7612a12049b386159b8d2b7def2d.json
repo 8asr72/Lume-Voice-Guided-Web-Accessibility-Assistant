@@ -1,0 +1,29 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Official Login\".  \n2. In the login form, look for the hidden box that says \"paramone\".  \n3. Note that the value inside that hidden box is your application number."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Official Login\".",
+            "selected_element": {
+                "id": "id-11",
+                "tag": "a",
+                "text": "Official Login"
+            },
+            "timestamp": "2026-09-20T18:41:13.806681"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the login form, look for the hidden box that says \"paramone\".",
+            "selected_element": {
+                "id": "id-13",
+                "tag": "input",
+                "text": "paramone (type=hidden)",
+                "type": "hidden"
+            },
+            "timestamp": "2026-09-20T18:41:19.438704"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click inside the box that says \"ssc exam no\".  \n2. Type your SSC exam number.  \n3. Click inside the box that says \"ssc pass year\".  \n4. Type the year you passed SSC.  \n5. Click inside the box that says \"appl dob\".  \n6. Type your date of birth in the format DD/MM/YYYY.  \n7. Click the button that says \"submit\".  \n8. After the page reloads, look for a line of text that says \"Application Number\" and note the number shown."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click inside the box that says \"ssc exam no\".",
+            "selected_element": {
+                "id": "id-15",
+                "tag": "input",
+                "text": "ssc exam no (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:32:08.710419"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type your SSC exam number.",
+            "selected_element": {
+                "id": "id-15",
+                "tag": "input",
+                "text": "ssc exam no (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:32:14.680449"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Click inside the box that says \"ssc pass year\".",
+            "selected_element": {
+                "id": "id-16",
+                "tag": "input",
+                "text": "ssc pass year (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:32:33.186566"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Type the year you passed SSC.",
+            "selected_element": {
+                "id": "id-16",
+                "tag": "input",
+                "text": "ssc pass year (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:32:41.586352"
+        },
+        {
+            "step_number": 5,
+            "step_text": "5. Click inside the box that says \"appl dob\".",
+            "selected_element": {
+                "id": "id-18",
+                "tag": "input",
+                "text": "appl dob (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:33:13.120814"
+        },
+        {
+            "step_number": 6,
+            "step_text": "6. Type your date of birth in the format DD/MM/YYYY.",
+            "selected_element": {
+                "id": "id-18",
+                "tag": "input",
+                "text": "appl dob (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-20T18:33:18.340851"
+        }
+    ]
+}

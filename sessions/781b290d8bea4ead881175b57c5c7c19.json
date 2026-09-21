@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"New\".  \n2. In the box that says \"Repository name\", type the name you want for your repository.  \n3. Click the button that says \"Create repository\".  \n4. On the new repository page, locate the section that says \"\u2026or push an existing repository from the command line\".  \n5. Copy the first line that starts with `git remote add origin`.  \n6. Open the Command Prompt (Windows) or Terminal (Mac/Linux) on your computer.  \n7. Navigate to the folder that contains your project files.  \n8. Type `git init` and press Enter.  \n9. Type `git add .` and press Enter.  \n10. Type `git commit -m \"Initial commit\"` and press Enter.  \n11. Paste the line you copied in step 5 and press Enter.  \n12. Type `git push -u origin main` and press Enter."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"New\".",
+            "selected_element": {
+                "id": "id-52",
+                "tag": "a",
+                "text": "New"
+            },
+            "timestamp": "2026-09-21T09:56:59.857856"
+        }
+    ]
+}

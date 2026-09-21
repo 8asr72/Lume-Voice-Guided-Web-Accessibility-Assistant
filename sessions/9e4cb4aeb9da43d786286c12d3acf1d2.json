@@ -1,0 +1,29 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Videos\".\n2. Click inside the box that says \"text box\" near the top of the page.\n3. Type the name of a movie you want to watch.\n4. Click the button that says \"Go\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Videos\".",
+            "selected_element": {
+                "id": "id-30",
+                "tag": "a",
+                "text": "Videos"
+            },
+            "timestamp": "2026-09-18T16:10:55.805674"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Click inside the box that says \"text box\" near the top of the page.",
+            "selected_element": {
+                "id": "id-58",
+                "tag": "input",
+                "text": "text box (type=text)",
+                "type": "text"
+            },
+            "timestamp": "2026-09-18T16:11:05.724190"
+        }
+    ]
+}

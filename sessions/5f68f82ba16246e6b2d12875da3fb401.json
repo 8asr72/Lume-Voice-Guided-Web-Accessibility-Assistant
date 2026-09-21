@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"RANKINGS\".  \n2. On the rankings page, click the tab or link that says \"MEN\".  \n3. Look for the list titled \"MEN'S RANKING\" and note the highlighted position."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"RANKINGS\".",
+            "selected_element": {
+                "id": "id-7",
+                "tag": "a",
+                "text": "RANKINGS (rankings)"
+            },
+            "timestamp": "2026-09-20T18:36:51.814393"
+        }
+    ]
+}

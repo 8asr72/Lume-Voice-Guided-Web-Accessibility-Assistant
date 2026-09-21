@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Toggle menu\".  \n2. Click the button that says \"Hostel\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Toggle menu\".",
+            "selected_element": {
+                "id": "id-14",
+                "tag": "button",
+                "text": "Toggle menu"
+            },
+            "timestamp": "2026-09-20T18:08:37.916887"
+        }
+    ]
+}

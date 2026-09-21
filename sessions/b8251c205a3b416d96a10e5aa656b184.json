@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"LOGIN REGISTER (Click here to Login in application)\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"LOGIN REGISTER (Click here to Login in application)\".",
+            "selected_element": {
+                "id": "id-10",
+                "tag": "a",
+                "text": "LOGIN REGISTER (Click here to Login in application)"
+            },
+            "timestamp": "2026-09-18T15:35:15.165864"
+        }
+    ]
+}

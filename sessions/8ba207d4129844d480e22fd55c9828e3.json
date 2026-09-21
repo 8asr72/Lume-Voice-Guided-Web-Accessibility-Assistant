@@ -1,0 +1,36 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Departments\".  \n2. On the Departments page, click the link that says \"Computer Science and Engineering\" or \"CSE\".  \n3. Look for a section titled \"Faculty\" or \"Faculty Members\".  \n4. Read the names listed there; they are the faculty names of the CSE department."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Departments\".",
+            "selected_element": {
+                "id": "id-8",
+                "tag": "a",
+                "text": "Departments"
+            },
+            "timestamp": "2026-09-20T22:20:43.971049"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. On the Departments page, click the link that says \"Computer Science and Engineering\" or \"CSE\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T22:20:53.625292"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Look for a section titled \"Faculty\" or \"Faculty Members\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T22:20:56.757646"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Read the names listed there; they are the faculty names of the CSE department.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T22:20:59.960330"
+        }
+    ]
+}

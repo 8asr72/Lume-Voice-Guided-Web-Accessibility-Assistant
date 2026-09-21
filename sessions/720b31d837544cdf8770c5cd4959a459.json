@@ -1,0 +1,35 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Compose\".  \n2. Click inside the box that says \"To\".  \n3. Type the email address of the person you want to email.  \n4. Click inside the box that says \"Subject\".  \n5. Type the subject of your email.  \n6. Click inside the large box below the subject where you can write the message.  \n7. Type your email message.  \n8. Click the button that says \"Send\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Compose\".",
+            "selected_element": {
+                "id": "id-30",
+                "tag": "div",
+                "text": "Compose",
+                "role": "button"
+            },
+            "timestamp": "2026-09-20T18:01:47.670418"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Click inside the box that says \"To\".",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:01:52.964930"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Type the email address of the person you want to email.",
+            "selected_element": {
+                "id": "id-19",
+                "tag": "input",
+                "text": "text box"
+            },
+            "timestamp": "2026-09-20T18:01:56.197783"
+        }
+    ]
+}

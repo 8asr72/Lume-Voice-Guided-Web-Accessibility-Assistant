@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Campus\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Campus\".",
+            "selected_element": {
+                "id": "id-11",
+                "tag": "a",
+                "text": "Campus"
+            },
+            "timestamp": "2026-09-20T18:07:48.095723"
+        }
+    ]
+}

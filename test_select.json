@@ -1,0 +1,17 @@
+{
+  "annotated_html": [
+    { "id": "id-11", "tag": "button", "text": "Tap to ask" },
+    { "id": "id-21", "tag": "button", "text": "Close search" },
+    { "id": "id-24", "tag": "button", "text": "Advanced search options" },
+    { "id": "id-25", "tag": "button", "text": "Clear search" },
+    { "id": "id-26", "tag": "button", "text": "Search mail" },
+    { "id": "id-28", "tag": "a", "text": "Support" },
+    { "id": "id-29", "tag": "a", "text": "Settings" },
+    { "id": "id-32", "tag": "a", "text": "Google Account" },
+    { "id": "id-39", "tag": "div", "text": "Compose" },
+    { "id": "id-40", "tag": "a", "text": "Inbox" },
+    { "id": "id-61", "tag": "div", "text": "Refresh" }
+  ],
+  "step_index": 0,
+  "session_id": "REPLACE_WITH_SESSION_ID_FROM_PARSE"
+}

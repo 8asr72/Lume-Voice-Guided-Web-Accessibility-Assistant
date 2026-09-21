@@ -1,0 +1,20 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Add files (type=button)\" (id-13)."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Add files (type=button)\" (id-13).",
+            "selected_element": {
+                "id": "id-13",
+                "tag": "button",
+                "text": "Add files (type=button)",
+                "type": "button",
+                "role": "menuitem"
+            },
+            "timestamp": "2026-09-18T15:36:51.289529"
+        }
+    ]
+}

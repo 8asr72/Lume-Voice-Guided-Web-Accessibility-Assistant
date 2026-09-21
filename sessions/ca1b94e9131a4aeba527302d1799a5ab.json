@@ -1,0 +1,40 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Departments\".  \n2. In the list that appears, click the link that says \"Computer Science Engineering CSE and CSBS Established 1995 3\".  \n3. Look for a link or button on the new page that mentions \"Faculty\" or \"Faculty Members\" and click it.  \n4. Scroll down the faculty page until you see the names listed under the Computer Science Department."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Departments\".",
+            "selected_element": {
+                "id": "id-8",
+                "tag": "a",
+                "text": "Departments"
+            },
+            "timestamp": "2026-09-20T18:06:54.342230"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the list that appears, click the link that says \"Computer Science Engineering CSE and CSBS Established 1995 3\".",
+            "selected_element": {
+                "id": "id-16",
+                "tag": "a",
+                "text": "Computer Science Engineering CSE and CSBS Established 1995 3"
+            },
+            "timestamp": "2026-09-20T18:06:59.394327"
+        },
+        {
+            "step_number": 3,
+            "step_text": "3. Look for a link or button on the new page that mentions \"Faculty\" or \"Faculty Members\" and click it.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:07:11.050348"
+        },
+        {
+            "step_number": 4,
+            "step_text": "4. Scroll down the faculty page until you see the names listed under the Computer Science Department.",
+            "selected_element": null,
+            "timestamp": "2026-09-20T18:07:14.365563"
+        }
+    ]
+}

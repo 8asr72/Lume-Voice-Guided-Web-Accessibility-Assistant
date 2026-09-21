@@ -1,0 +1,30 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click inside the box that says \"Search\".  \n2. Type the words you want to look for.  \n3. Click the button that says \"Google Search\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click inside the box that says \"Search\".",
+            "selected_element": {
+                "id": "id-19",
+                "tag": "textarea",
+                "text": "Search",
+                "role": "combobox"
+            },
+            "timestamp": "2026-09-18T15:37:45.754999"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. Type the words you want to look for.",
+            "selected_element": {
+                "id": "id-19",
+                "tag": "textarea",
+                "text": "Search",
+                "role": "combobox"
+            },
+            "timestamp": "2026-09-18T15:37:50.638886"
+        }
+    ]
+}

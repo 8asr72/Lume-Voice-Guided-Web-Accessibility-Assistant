@@ -1,0 +1,18 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the button that says \"Inbox (Inbox 924 unread)\".  \n2. Scroll down if needed until you see the line that says \"095453 is your X verification code X Confirm your email addr\".  \n3. Click the link that says \"095453 is your X verification code X Confirm your email addr\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the button that says \"Inbox (Inbox 924 unread)\".",
+            "selected_element": {
+                "id": "id-31",
+                "tag": "a",
+                "text": "Inbox (Inbox 924 unread)"
+            },
+            "timestamp": "2026-09-20T22:23:22.416494"
+        }
+    ]
+}

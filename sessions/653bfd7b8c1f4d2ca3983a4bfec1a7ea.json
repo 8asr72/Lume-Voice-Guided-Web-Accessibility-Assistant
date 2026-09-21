@@ -1,0 +1,25 @@
+{
+    "message": "",
+    "instructions": [
+        "1. Click the link that says \"Google apps\".  \n2. In the panel that opens, click the icon that says \"Gmail\"."
+    ],
+    "selected_elements": [
+        {
+            "step_number": 1,
+            "step_text": "1. Click the link that says \"Google apps\".",
+            "selected_element": {
+                "id": "id-26",
+                "tag": "a",
+                "text": "Google apps",
+                "role": "button"
+            },
+            "timestamp": "2026-09-18T16:11:23.611104"
+        },
+        {
+            "step_number": 2,
+            "step_text": "2. In the panel that opens, click the icon that says \"Gmail\".",
+            "selected_element": null,
+            "timestamp": "2026-09-18T16:11:29.483664"
+        }
+    ]
+}
